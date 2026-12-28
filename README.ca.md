@@ -8,9 +8,16 @@
 
 ![NuAnda Epistula](https://nuanda2.com/img/nuanda-epistula-portada-ca.webp)
 
+## Com es paga Epistula
+
+1. **Prova-la gratis durant 3 dies.** La intel·ligència artificial hi està inclosa: no cal cap clau.
+2. **Activa la llicència per al teu ordinador.** 10 € al mes o 90 € l'any. Amb el primer pagament hi afegeixes 5 € de saldo per a la intel·ligència artificial d'Anthropic (Claude): en total 15 € amb el pla mensual o 95 € amb l'anual, més IVA.
+3. **Fes servir el saldo.** Cada resum o resposta en gasta una petita part. A Epistula veus sempre quant et queda.
+4. **Recarrega només quan s'acabi.** Tria 5, 10 o 20 €. La recàrrega se suma al saldo i no es renova sola.
+
 ## Llegeix menys i entén-ho abans
 
-Epistula resumeix el correu obert i destaca què et demanen, els terminis i la informació que hi falta. També resumeix els adjunts que triïs: PDF, Word, Excel, PowerPoint, textos i imatges.
+Epistula resumeix el correu obert i destaca què et demanen, els terminis i la informació que hi falta. També resumeix els adjunts que triïs: PDF, Word, Excel, PowerPoint i textos. Per a les imatges i els documents escanejats et cal la teva clau d'OpenAI o Anthropic. La prova gratuïta no inclou els adjunts.
 
 ![Resum d'un correu i respostes ràpides a NuAnda Epistula](https://nuanda2.com/img/nuanda-epistula-riassunto-ca.webp)
 
@@ -66,13 +73,13 @@ Per connectar les teves bústies:
 ## Com començar
 
 1. **Demana la prova** o tria una llicència. T'enviem per correu l'enllaç per instal·lar Epistula i el teu codi.
-2. **Obre'l a Outlook** i escriu-hi el codi. Al Mac, obre'l des d'Aplicacions. La clau d'IA gratuïta es crea sola.
-3. **Si et cal més**, posa la teva clau d'OpenAI o Anthropic a la configuració.
+2. **Obre'l a Outlook** i escriu-hi el codi. Al Mac, obre'l des d'Aplicacions.
+3. **Si ho prefereixes**, fes servir la teva clau d'OpenAI o Anthropic a la configuració.
 4. **Obre un correu** i prem «Resumeix aquest correu».
 
 ## On van els teus correus
 
-El text del correu només s'envia quan fas servir una funció. Amb la clau gratuïta passa pel servidor de NuAnda, que no el desa, i va a Cloudflare, el servei que executa la IA. Amb la teva clau va només al servei que triïs, i la clau queda xifrada al teu dispositiu, protegida per la teva contrasenya. Amb la teva clau d'OpenAI o Anthropic també pots enviar els adjunts que triïs. Al Mac, la contrasenya de les bústies queda xifrada a l'ordinador i només serveix per parlar amb el servidor del teu correu: NuAnda no la rep.
+El text del correu només s'envia quan fas servir una funció. Amb la IA inclosa passa pel servidor de NuAnda, que no el desa, i va a Cloudflare a la prova gratuïta, i a Anthropic o a Cloudflare amb la llicència. Amb la teva clau va només al servei que triïs, i la clau queda xifrada al teu dispositiu, protegida per la teva contrasenya. Dels adjunts de PDF, Word, Excel, PowerPoint i text que triïs només se n'envia el text. Al Mac, la contrasenya de les bústies queda xifrada a l'ordinador i només serveix per parlar amb el servidor del teu correu: NuAnda no la rep.
 
 ## Què no fa
 
@@ -85,7 +92,7 @@ No envia ni elimina correus: l'última paraula és teva. La IA es pot equivocar,
 - **Correcció i traducció.** Veus l'abans i el després de l'esborrany abans de canviar-lo.
 - **Preguntes a tot el correu.** Al programa per a Windows, amb els correus que ha fet servir per respondre.
 - **Plantilles i reunions.** Textos desats amb drecera i cites ja emplenades a partir d'un correu.
-- **IA gratuïta inclosa.** Fins a 15 sol·licituds al dia, o la teva clau d'OpenAI o Anthropic.
+- **IA inclosa.** A punt en instal·lar-lo, amb un saldo que veus sempre a Epistula.
 
 ## Per a qui és
 
@@ -103,11 +110,17 @@ Windows, macOS, Web
 
 ## Preguntes freqüents
 
-**Quant costa la intel·ligència artificial?**  
-La clau inclosa és gratuïta, fins a 15 sol·licituds al dia. La quota és comuna a tots els usuaris: si s'esgota, ho proves més tard. No llegeix els adjunts ni els textos molt llargs. Per fer-la servir sense aquests límits, posa la teva clau i paga directament a OpenAI o Anthropic.
+**On la puc fer servir?**  
+En un ordinador, Windows o Mac, i a més a l'Outlook al web amb la mateixa bústia, si és de Microsoft 365 o d'Outlook.com. El saldo és un de sol per a tots.
 
-**N'hi ha prou amb la subscripció a un assistent com ChatGPT?**  
-No. Cal una clau API, que es crea a part i té el seu propi saldo.
+**Quant duren 5 € de saldo?**  
+Uns 180 esborranys, o un parell de setmanes si fas servir la IA per a una desena de correus al dia. És una estimació: depèn de la llargada.
+
+**Què pago cada mes?**  
+La subscripció, i les recàrregues només quan tu les facis. Els 5 € de saldo inicials es paguen un sol cop, amb la primera compra.
+
+**Què passa si s'acaba el saldo?**  
+Els resums i les respostes s'aturen fins que recarreguis. El que has escrit es conserva. Si tens una clau d'OpenAI o Anthropic, la pots fer servir.
 
 **Funciona amb Gmail?**  
 Sí, si el compte està configurat a Outlook clàssic per a Windows. A les altres versions d'Outlook calen comptes de Microsoft.

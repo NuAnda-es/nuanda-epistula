@@ -8,9 +8,16 @@
 
 ![NuAnda Epistula](https://nuanda2.com/img/nuanda-epistula-portada-it.webp)
 
+## Come si paga Epistula
+
+1. **Provala gratis per 3 giorni.** L'intelligenza artificiale è compresa: non serve nessuna chiave.
+2. **Attiva la licenza per il tuo computer.** 10 € al mese o 90 € l'anno. Con il primo pagamento aggiungi 5 € di credito per l'intelligenza artificiale di Anthropic (Claude): in tutto 15 € con il mensile o 95 € con l'annuale, più IVA.
+3. **Usa il credito.** Ogni riassunto o risposta ne usa una piccola parte. In Epistula vedi sempre quanto ti resta.
+4. **Ricarica solo quando finisce.** Scegli 5, 10 o 20 €. La ricarica si aggiunge al saldo e non si rinnova da sola.
+
 ## Leggi meno, capisci subito
 
-Epistula riassume l'email aperta e mette in evidenza che cosa ti chiedono, le scadenze e le informazioni che mancano. Riassume anche gli allegati che scegli: PDF, Word, Excel, PowerPoint, testi e immagini.
+Epistula riassume l'email aperta e mette in evidenza che cosa ti chiedono, le scadenze e le informazioni che mancano. Riassume anche gli allegati che scegli: PDF, Word, Excel, PowerPoint e testi. Per le immagini e i documenti scansionati serve la tua chiave OpenAI o Anthropic. La prova gratuita non comprende gli allegati.
 
 ![Riassunto di un'email e risposte rapide in NuAnda Epistula](https://nuanda2.com/img/nuanda-epistula-riassunto-it.webp)
 
@@ -66,13 +73,13 @@ Per collegare le tue caselle:
 ## Come iniziare
 
 1. **Chiedi la prova** o scegli una licenza. Ti inviamo per email il link per installare Epistula e il tuo codice.
-2. **Aprilo in Outlook** e scrivi il codice. Sul Mac aprilo da Applicazioni. La chiave AI gratuita si crea da sola.
-3. **Se ti serve di più**, metti la tua chiave OpenAI o Anthropic dalle Impostazioni.
+2. **Aprilo in Outlook** e scrivi il codice. Sul Mac aprilo da Applicazioni.
+3. **Se preferisci**, usa la tua chiave OpenAI o Anthropic dalle Impostazioni.
 4. **Apri un'email** e premi «Riassumi questa email».
 
 ## Dove vanno le tue email
 
-Il testo dell'email parte solo quando usi una funzione. Con la chiave gratuita passa dal server NuAnda, che non lo conserva, e va a Cloudflare, il servizio che fa girare l'AI. Con la tua chiave va solo al servizio che scegli, e la chiave resta cifrata sul tuo dispositivo, protetta dalla tua password. Con la tua chiave OpenAI o Anthropic puoi mandare anche gli allegati che scegli. Sul Mac la password delle caselle resta cifrata sul computer e serve solo a parlare con il server della tua posta: NuAnda non la riceve.
+Il testo dell'email parte solo quando usi una funzione. Con l'AI compresa passa dal server NuAnda, che non lo conserva, e va a Cloudflare nella prova gratuita, e ad Anthropic o a Cloudflare con la licenza. Con la tua chiave va solo al servizio che scegli, e la chiave resta cifrata sul tuo dispositivo, protetta dalla tua password. Degli allegati PDF, Word, Excel, PowerPoint e di testo che scegli parte solo il testo. Sul Mac la password delle caselle resta cifrata sul computer e serve solo a parlare con il server della tua posta: NuAnda non la riceve.
 
 ## Che cosa non fa
 
@@ -85,7 +92,7 @@ Non invia e non elimina email: l'ultima parola è tua. L'AI può sbagliare, quin
 - **Correzione e traduzione.** Vedi il prima e il dopo della bozza, prima di cambiarla.
 - **Domande a tutta la posta.** Nel programma per Windows, con le email usate per rispondere.
 - **Modelli e riunioni.** Testi salvati con scorciatoia e appuntamenti già compilati da un'email.
-- **AI gratuita compresa.** Fino a 15 richieste al giorno, o la tua chiave OpenAI o Anthropic.
+- **AI compresa.** Pronta appena installi, con un credito che vedi sempre in Epistula.
 
 ## Per chi è
 
@@ -103,11 +110,17 @@ Windows, macOS, Web
 
 ## Domande frequenti
 
-**Quanto costa l'intelligenza artificiale?**  
-La chiave compresa è gratuita, fino a 15 richieste al giorno. La quota è comune a tutti gli utenti: se finisce, riprovi più tardi. Non legge gli allegati né i testi molto lunghi. Per usarla senza questi limiti metti la tua chiave e paghi direttamente OpenAI o Anthropic.
+**Dove posso usarla?**  
+Su un computer, Windows o Mac, e in più in Outlook sul web con la stessa casella di posta, se è di Microsoft 365 o di Outlook.com. Il credito è uno solo per tutti.
 
-**Basta l'abbonamento a un assistente come ChatGPT?**  
-No. Serve una chiave API, che si crea a parte e ha un credito suo.
+**Quanto durano 5 € di credito?**  
+Circa 180 bozze, o un paio di settimane se usi l'AI per una decina di email al giorno. È una stima: dipende da quanto sono lunghe.
+
+**Che cosa pago ogni mese?**  
+L'abbonamento, e le ricariche solo quando le fai tu. I 5 € di credito iniziali li paghi una volta, con il primo acquisto.
+
+**Che cosa succede se il credito finisce?**  
+Riassunti e risposte si fermano finché non ricarichi. Quello che hai scritto resta. Se hai una chiave OpenAI o Anthropic, puoi usare quella.
 
 **Funziona con Gmail?**  
 Sì, se l'account è configurato in Outlook classico per Windows. Nelle altre versioni di Outlook servono caselle Microsoft.

@@ -8,9 +8,16 @@
 
 ![NuAnda Epistula](https://nuanda.es/img/nuanda-epistula-portada-es.webp)
 
+## Cómo se paga Epistula
+
+1. **Pruébala gratis durante 3 días.** La inteligencia artificial está incluida: no necesitas ninguna clave.
+2. **Activa la licencia para tu ordenador.** 10 € al mes o 90 € al año. Con el primer pago añades 5 € de saldo para la inteligencia artificial de Anthropic (Claude): en total 15 € con el plan mensual o 95 € con el anual, más IVA.
+3. **Usa el saldo.** Cada resumen o respuesta gasta una pequeña parte. En Epistula ves siempre cuánto te queda.
+4. **Recarga solo cuando se acabe.** Elige 5, 10 o 20 €. La recarga se suma al saldo y no se renueva sola.
+
 ## Lee menos y entiéndelo antes
 
-Epistula resume el correo abierto y destaca lo que te piden, los plazos y la información que falta. También resume los adjuntos que elijas: PDF, Word, Excel, PowerPoint, textos e imágenes.
+Epistula resume el correo abierto y destaca lo que te piden, los plazos y la información que falta. También resume los adjuntos que elijas: PDF, Word, Excel, PowerPoint y textos. Para las imágenes y los documentos escaneados necesitas tu clave de OpenAI o Anthropic. La prueba gratuita no incluye los adjuntos.
 
 ![Resumen de un correo y respuestas rápidas en NuAnda Epistula](https://nuanda.es/img/nuanda-epistula-riassunto-es.webp)
 
@@ -66,13 +73,13 @@ Para conectar tus buzones:
 ## Cómo empezar
 
 1. **Pide la prueba** o elige una licencia. Te enviamos por correo el enlace para instalar Epistula y tu código.
-2. **Ábrelo en Outlook** y escribe el código. En el Mac, ábrelo desde Aplicaciones. La clave de IA gratuita se crea sola.
-3. **Si necesitas más**, pon tu clave de OpenAI o Anthropic en los ajustes.
+2. **Ábrelo en Outlook** y escribe el código. En el Mac, ábrelo desde Aplicaciones.
+3. **Si lo prefieres**, usa tu clave de OpenAI o Anthropic en los ajustes.
 4. **Abre un correo** y pulsa «Resumir este correo».
 
 ## Adónde van tus correos
 
-El texto del correo solo se envía cuando usas una función. Con la clave gratuita pasa por el servidor de NuAnda, que no lo guarda, y va a Cloudflare, el servicio que ejecuta la IA. Con tu propia clave va solo al servicio que elijas, y la clave queda cifrada en tu dispositivo, protegida por tu contraseña. Con tu clave de OpenAI o Anthropic también puedes enviar los adjuntos que elijas. En el Mac, la contraseña de los buzones queda cifrada en el ordenador y solo sirve para hablar con el servidor de tu correo: NuAnda no la recibe.
+El texto del correo solo se envía cuando usas una función. Con la IA incluida pasa por el servidor de NuAnda, que no lo guarda, y va a Cloudflare en la prueba gratuita, y a Anthropic o a Cloudflare con la licencia. Con tu propia clave va solo al servicio que elijas, y la clave queda cifrada en tu dispositivo, protegida por tu contraseña. De los adjuntos de PDF, Word, Excel, PowerPoint y texto que elijas solo se envía el texto. En el Mac, la contraseña de los buzones queda cifrada en el ordenador y solo sirve para hablar con el servidor de tu correo: NuAnda no la recibe.
 
 ## Lo que no hace
 
@@ -85,7 +92,7 @@ No envía ni elimina correos: la última palabra es tuya. La IA puede equivocars
 - **Corrección y traducción.** Ves el antes y el después de tu borrador antes de cambiarlo.
 - **Preguntas a todo el correo.** En el programa para Windows, con los correos que ha utilizado para responder.
 - **Plantillas y reuniones.** Textos guardados con atajo y citas ya rellenadas a partir de un correo.
-- **IA gratuita incluida.** Hasta 15 solicitudes al día, o tu clave de OpenAI o Anthropic.
+- **IA incluida.** Lista al instalar, con un saldo que ves siempre en Epistula.
 
 ## Para quién es
 
@@ -103,11 +110,17 @@ Windows, macOS, Web
 
 ## Preguntas frecuentes
 
-**¿Cuánto cuesta la inteligencia artificial?**  
-La clave incluida es gratuita, hasta 15 solicitudes al día. La cuota es común a todos los usuarios: si se acaba, lo intentas más tarde. No lee los adjuntos ni los textos muy largos. Para usarla sin estos límites, pon tu clave y paga directamente a OpenAI o Anthropic.
+**¿Dónde puedo usarla?**  
+En un ordenador, Windows o Mac, y además en Outlook en la web con el mismo buzón, si es de Microsoft 365 o de Outlook.com. El saldo es uno solo para todos.
 
-**¿Basta con la suscripción a un asistente como ChatGPT?**  
-No. Hace falta una clave API, que se crea aparte y tiene su propio saldo.
+**¿Cuánto duran 5 € de saldo?**  
+Unos 180 borradores, o un par de semanas si usas la IA para una decena de correos al día. Es una estimación: depende de lo largos que sean.
+
+**¿Qué pago cada mes?**  
+La suscripción, y las recargas solo cuando tú las hagas. Los 5 € de saldo iniciales se pagan una vez, con la primera compra.
+
+**¿Qué pasa si se acaba el saldo?**  
+Los resúmenes y las respuestas se detienen hasta que recargues. Lo que has escrito se conserva. Si tienes una clave de OpenAI o Anthropic, puedes usarla.
 
 **¿Funciona con Gmail?**  
 Sí, si la cuenta está configurada en Outlook clásico para Windows. En las demás versiones de Outlook hacen falta cuentas de Microsoft.
