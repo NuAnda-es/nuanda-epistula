@@ -114,7 +114,7 @@ Windows, macOS, Web
 En un ordinador, Windows o Mac, i a més a l'Outlook al web amb la mateixa bústia, si és de Microsoft 365 o d'Outlook.com. El saldo és un de sol per a tots.
 
 **Quant duren 5 € de saldo?**  
-Uns 180 esborranys, o un parell de setmanes si fas servir la IA per a una desena de correus al dia. És una estimació: depèn de la llargada.
+Depèn del model que triïs a Epistula: uns 180 esborranys amb Sonnet, uns 90 amb Opus o uns 3.600 amb Haiku. Amb Sonnet, un parell de setmanes si fas servir la IA per a una desena de correus al dia. Són estimacions: depèn de la llargada. Pots canviar de model quan vulguis.
 
 **Què pago cada mes?**  
 La subscripció, i les recàrregues només quan tu les facis. Els 5 € de saldo inicials es paguen un sol cop, amb la primera compra.

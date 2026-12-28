@@ -114,7 +114,7 @@ Windows, macOS, Web
 Su un computer, Windows o Mac, e in più in Outlook sul web con la stessa casella di posta, se è di Microsoft 365 o di Outlook.com. Il credito è uno solo per tutti.
 
 **Quanto durano 5 € di credito?**  
-Circa 180 bozze, o un paio di settimane se usi l'AI per una decina di email al giorno. È una stima: dipende da quanto sono lunghe.
+Dipende dal modello che scegli in Epistula: circa 180 bozze con Sonnet, circa 90 con Opus o circa 3.600 con Haiku. Con Sonnet, un paio di settimane se usi l'AI per una decina di email al giorno. Sono stime: dipende da quanto sono lunghe. Puoi cambiare modello quando vuoi.
 
 **Che cosa pago ogni mese?**  
 L'abbonamento, e le ricariche solo quando le fai tu. I 5 € di credito iniziali li paghi una volta, con il primo acquisto.

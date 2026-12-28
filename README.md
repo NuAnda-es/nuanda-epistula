@@ -114,7 +114,7 @@ Windows, macOS, Web
 En un ordenador, Windows o Mac, y además en Outlook en la web con el mismo buzón, si es de Microsoft 365 o de Outlook.com. El saldo es uno solo para todos.
 
 **¿Cuánto duran 5 € de saldo?**  
-Unos 180 borradores, o un par de semanas si usas la IA para una decena de correos al día. Es una estimación: depende de lo largos que sean.
+Depende del modelo que elijas en Epistula: unos 180 borradores con Sonnet, unos 90 con Opus o unos 3.600 con Haiku. Con Sonnet, un par de semanas si usas la IA para una decena de correos al día. Son estimaciones: depende de lo largos que sean. Puedes cambiar de modelo cuando quieras.
 
 **¿Qué pago cada mes?**  
 La suscripción, y las recargas solo cuando tú las hagas. Los 5 € de saldo iniciales se pagan una vez, con la primera compra.
