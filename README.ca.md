@@ -70,6 +70,20 @@ Per connectar les teves bústies:
 
 ![Afegir una bústia a NuAnda Epistula per a Mac, amb el servidor trobat automàticament](https://nuanda2.com/img/nuanda-epistula-mac-aggiungi-ca.webp)
 
+## Al mòbil
+
+Totes les teves bústies juntes al telèfon: entrada, enviats, esborranys, arxiu i paperera, de tots els comptes o d'un de sol. Obres un correu, llegeixes el resum i prepares la resposta, també dictant-la. Revises la resposta i l'envies des de l'app, amb el compte que triïs, o la deses a Esborranys. També pots moure o eliminar un correu fent-lo lliscar.
+
+![Correus de totes les bústies a NuAnda Epistula per a Android](https://nuanda2.com/img/nuanda-epistula-android-buzones-ca.webp)
+
+![Resum d'un correu a NuAnda Epistula per a Android](https://nuanda2.com/img/nuanda-epistula-android-resumen-ca.webp)
+
+Funciona amb bústies IMAP i amb Microsoft 365, en telèfons amb Android 10 o posterior. La mateixa llicència val per al teu ordinador i per a un telèfon, amb el mateix codi.
+
+Descarregar per a Android
+
+En instal·lar-la, Android et demanarà permís per instal·lar una app baixada d'internet: accepta'l només si l'has baixada de nuanda.es o nuanda2.com.
+
 ## Com començar
 
 1. **Demana la prova** o tria una llicència. T'enviem per correu l'enllaç per instal·lar Epistula i el teu codi.
@@ -79,11 +93,11 @@ Per connectar les teves bústies:
 
 ## On van els teus correus
 
-El text del correu només s'envia quan fas servir una funció. Amb la IA inclosa passa pel servidor de NuAnda, que no el desa, i va a Cloudflare a la prova gratuïta, i a Anthropic o a Cloudflare amb la llicència. Amb la teva clau va només al servei que triïs, i la clau queda xifrada al teu dispositiu, protegida per la teva contrasenya. Dels adjunts de PDF, Word, Excel, PowerPoint i text que triïs només se n'envia el text. Al Mac, la contrasenya de les bústies queda xifrada a l'ordinador i només serveix per parlar amb el servidor del teu correu: NuAnda no la rep.
+El text del correu només s'envia quan fas servir una funció. Amb la IA inclosa passa pel servidor de NuAnda, que no el desa, i va a Cloudflare a la prova gratuïta, i a Anthropic o a Cloudflare amb la llicència. Amb la teva clau va només al servei que triïs, i la clau queda xifrada al teu dispositiu, protegida per la teva contrasenya. Dels adjunts de PDF, Word, Excel, PowerPoint i text que triïs només se n'envia el text. Al Mac i al telèfon, la contrasenya de les bústies queda xifrada al dispositiu i només serveix per parlar amb el servidor del teu correu: NuAnda no la rep.
 
 ## Què no fa
 
-No envia ni elimina correus: l'última paraula és teva. La IA es pot equivocar, així que revisa sempre abans d'enviar. Encara no està disponible per al mòbil.
+No envia, mou ni elimina res pel seu compte: l'última paraula és teva. A Windows, Mac i el web prepara el text i l'envies tu des del teu correu; al mòbil, només quan tu ho demanes. La IA es pot equivocar, així que revisa sempre abans d'enviar.
 
 ## Què fa
 
@@ -100,7 +114,7 @@ Per a qui passa part del dia contestant correus a Outlook: despatxos, comerços,
 
 ## Sistemes
 
-Windows, macOS, Web
+Windows, macOS, Android, Web
 
 ## Instal·lació
 
@@ -111,7 +125,7 @@ Windows, macOS, Web
 ## Preguntes freqüents
 
 **On la puc fer servir?**  
-En un ordinador, Windows o Mac, i a més a l'Outlook al web amb la mateixa bústia, si és de Microsoft 365 o d'Outlook.com. El saldo és un de sol per a tots.
+En un ordinador, Windows o Mac, en un telèfon Android i a més a l'Outlook al web amb la mateixa bústia, si és de Microsoft 365 o d'Outlook.com. El saldo és un de sol per a tots.
 
 **Quant duren 5 € de saldo?**  
 Depèn del model que triïs a Epistula: uns 180 esborranys amb Sonnet, uns 90 amb Opus o uns 3.600 amb Haiku. Amb Sonnet, un parell de setmanes si fas servir la IA per a una desena de correus al dia. Són estimacions: depèn de la llargada. Pots canviar de model quan vulguis.

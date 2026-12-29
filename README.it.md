@@ -70,6 +70,20 @@ Per collegare le tue caselle:
 
 ![Aggiunta di una casella in NuAnda Epistula per Mac, con il server trovato da solo](https://nuanda2.com/img/nuanda-epistula-mac-aggiungi-it.webp)
 
+## Sul telefono
+
+Tutte le tue caselle insieme sul telefono: posta in arrivo, inviata, bozze, archivio ed eliminata, di tutti gli account o di uno solo. Apri un'email, leggi il riassunto e prepari la risposta, anche dettandola. Controlli la risposta e la invii dall'app, con l'account che scegli, oppure la salvi nelle Bozze. Puoi anche spostare o eliminare un'email facendola scorrere.
+
+![Email di tutte le caselle in NuAnda Epistula per Android](https://nuanda2.com/img/nuanda-epistula-android-buzones-it.webp)
+
+![Riassunto di un'email in NuAnda Epistula per Android](https://nuanda2.com/img/nuanda-epistula-android-resumen-it.webp)
+
+Funziona con le caselle IMAP e con Microsoft 365, su telefoni con Android 10 o successivo. La stessa licenza vale per il tuo computer e per un telefono, con lo stesso codice.
+
+Scarica per Android
+
+Quando la installi, Android ti chiede il permesso per un'app scaricata da internet: accettalo solo se l'hai scaricata da nuanda.es o nuanda2.com.
+
 ## Come iniziare
 
 1. **Chiedi la prova** o scegli una licenza. Ti inviamo per email il link per installare Epistula e il tuo codice.
@@ -79,11 +93,11 @@ Per collegare le tue caselle:
 
 ## Dove vanno le tue email
 
-Il testo dell'email parte solo quando usi una funzione. Con l'AI compresa passa dal server NuAnda, che non lo conserva, e va a Cloudflare nella prova gratuita, e ad Anthropic o a Cloudflare con la licenza. Con la tua chiave va solo al servizio che scegli, e la chiave resta cifrata sul tuo dispositivo, protetta dalla tua password. Degli allegati PDF, Word, Excel, PowerPoint e di testo che scegli parte solo il testo. Sul Mac la password delle caselle resta cifrata sul computer e serve solo a parlare con il server della tua posta: NuAnda non la riceve.
+Il testo dell'email parte solo quando usi una funzione. Con l'AI compresa passa dal server NuAnda, che non lo conserva, e va a Cloudflare nella prova gratuita, e ad Anthropic o a Cloudflare con la licenza. Con la tua chiave va solo al servizio che scegli, e la chiave resta cifrata sul tuo dispositivo, protetta dalla tua password. Degli allegati PDF, Word, Excel, PowerPoint e di testo che scegli parte solo il testo. Sul Mac e sul telefono la password delle caselle resta cifrata sul dispositivo e serve solo a parlare con il server della tua posta: NuAnda non la riceve.
 
 ## Che cosa non fa
 
-Non invia e non elimina email: l'ultima parola è tua. L'AI può sbagliare, quindi rileggi sempre prima di inviare. Per il telefono non è ancora disponibile.
+Non invia, non sposta e non elimina niente da sola: l'ultima parola è tua. Su Windows, Mac e web prepara il testo e lo invii tu dalla tua posta; sul telefono, solo quando lo chiedi tu. L'AI può sbagliare, quindi rileggi sempre prima di inviare.
 
 ## Cosa fa
 
@@ -100,7 +114,7 @@ Per chi passa parte della giornata a rispondere alle email in Outlook: studi, ne
 
 ## Sistemi
 
-Windows, macOS, Web
+Windows, macOS, Android, Web
 
 ## Installazione
 
@@ -111,7 +125,7 @@ Windows, macOS, Web
 ## Domande frequenti
 
 **Dove posso usarla?**  
-Su un computer, Windows o Mac, e in più in Outlook sul web con la stessa casella di posta, se è di Microsoft 365 o di Outlook.com. Il credito è uno solo per tutti.
+Su un computer, Windows o Mac, su un telefono Android e in più in Outlook sul web con la stessa casella di posta, se è di Microsoft 365 o di Outlook.com. Il credito è uno solo per tutti.
 
 **Quanto durano 5 € di credito?**  
 Dipende dal modello che scegli in Epistula: circa 180 bozze con Sonnet, circa 90 con Opus o circa 3.600 con Haiku. Con Sonnet, un paio di settimane se usi l'AI per una decina di email al giorno. Sono stime: dipende da quanto sono lunghe. Puoi cambiare modello quando vuoi.

@@ -70,6 +70,20 @@ Para conectar tus buzones:
 
 ![Añadir un buzón en NuAnda Epistula para Mac, con el servidor encontrado automáticamente](https://nuanda.es/img/nuanda-epistula-mac-aggiungi-es.webp)
 
+## En el móvil
+
+Todos tus buzones juntos en el teléfono: entrada, enviados, borradores, archivo y papelera, de todas las cuentas o de una sola. Abres un correo, lees el resumen y preparas la respuesta, también dictándola. Revisas la respuesta y la envías desde la app, con la cuenta que elijas, o la guardas en Borradores. También puedes mover o eliminar un correo deslizándolo.
+
+![Correos de todos los buzones en NuAnda Epistula para Android](https://nuanda.es/img/nuanda-epistula-android-buzones-es.webp)
+
+![Resumen de un correo en NuAnda Epistula para Android](https://nuanda.es/img/nuanda-epistula-android-resumen-es.webp)
+
+Funciona con buzones IMAP y con Microsoft 365, en teléfonos con Android 10 o posterior. La misma licencia vale para tu ordenador y para un teléfono, con el mismo código.
+
+Descargar para Android
+
+Al instalarla, Android te pedirá permiso para instalar una app descargada de internet: acéptalo solo si la has descargado de nuanda.es o nuanda2.com.
+
 ## Cómo empezar
 
 1. **Pide la prueba** o elige una licencia. Te enviamos por correo el enlace para instalar Epistula y tu código.
@@ -79,11 +93,11 @@ Para conectar tus buzones:
 
 ## Adónde van tus correos
 
-El texto del correo solo se envía cuando usas una función. Con la IA incluida pasa por el servidor de NuAnda, que no lo guarda, y va a Cloudflare en la prueba gratuita, y a Anthropic o a Cloudflare con la licencia. Con tu propia clave va solo al servicio que elijas, y la clave queda cifrada en tu dispositivo, protegida por tu contraseña. De los adjuntos de PDF, Word, Excel, PowerPoint y texto que elijas solo se envía el texto. En el Mac, la contraseña de los buzones queda cifrada en el ordenador y solo sirve para hablar con el servidor de tu correo: NuAnda no la recibe.
+El texto del correo solo se envía cuando usas una función. Con la IA incluida pasa por el servidor de NuAnda, que no lo guarda, y va a Cloudflare en la prueba gratuita, y a Anthropic o a Cloudflare con la licencia. Con tu propia clave va solo al servicio que elijas, y la clave queda cifrada en tu dispositivo, protegida por tu contraseña. De los adjuntos de PDF, Word, Excel, PowerPoint y texto que elijas solo se envía el texto. En el Mac y en el teléfono, la contraseña de los buzones queda cifrada en el dispositivo y solo sirve para hablar con el servidor de tu correo: NuAnda no la recibe.
 
 ## Lo que no hace
 
-No envía ni elimina correos: la última palabra es tuya. La IA puede equivocarse, así que revisa siempre antes de enviar. Todavía no está disponible para el móvil.
+No envía, mueve ni elimina nada por su cuenta: la última palabra es tuya. En Windows, Mac y la web prepara el texto y lo envías tú desde tu correo; en el móvil, solo cuando tú lo pides. La IA puede equivocarse, así que revisa siempre antes de enviar.
 
 ## Qué hace
 
@@ -100,7 +114,7 @@ Para quien pasa parte del día contestando correos en Outlook: despachos, comerc
 
 ## Sistemas
 
-Windows, macOS, Web
+Windows, macOS, Android, Web
 
 ## Instalación
 
@@ -111,7 +125,7 @@ Windows, macOS, Web
 ## Preguntas frecuentes
 
 **¿Dónde puedo usarla?**  
-En un ordenador, Windows o Mac, y además en Outlook en la web con el mismo buzón, si es de Microsoft 365 o de Outlook.com. El saldo es uno solo para todos.
+En un ordenador, Windows o Mac, en un teléfono Android y además en Outlook en la web con el mismo buzón, si es de Microsoft 365 o de Outlook.com. El saldo es uno solo para todos.
 
 **¿Cuánto duran 5 € de saldo?**  
 Depende del modelo que elijas en Epistula: unos 180 borradores con Sonnet, unos 90 con Opus o unos 3.600 con Haiku. Con Sonnet, un par de semanas si usas la IA para una decena de correos al día. Son estimaciones: depende de lo largos que sean. Puedes cambiar de modelo cuando quieras.
